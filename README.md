@@ -27,6 +27,12 @@ Then visit `http://localhost:8000`.
 
 ## Notes
 
+### Recent updates
+
+- Announce a new arXiv release only while the paper has no confirmed acceptance. Once accepted, replace its release notice with the dated acceptance notice and keep the list newest first. Keep the publication entry and its arXiv link.
+- Link each paper name in a news item to its project page when available; otherwise link to its publication anchor on this homepage. Apply this per paper even when several papers share a news item.
+
+
 - The official al-folio repository was slow to download in this environment, so this folder uses an al-folio-inspired static structure.
 - Update under-review paper statuses before making the site public.
 - Add real project thumbnails under `assets/img/` if desired.
