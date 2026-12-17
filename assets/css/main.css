@@ -952,6 +952,10 @@ footer p {
     height: 190px;
   }
 
+  .paper h4 {
+    -webkit-line-clamp: 3;
+  }
+
   .paper-figure {
     width: 238px;
     height: 134px;
